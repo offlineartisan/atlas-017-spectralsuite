@@ -1,10 +1,16 @@
 # atlas-017-spectralsuite
 
-FFT spectral manglers: Bin Scrambler, Gate, Freq Shifter, Freq Magnet
+**Bin lottery** · Scramble selected frequency bins.
+
+![Atlas 017 Bin lottery CLAP editor with Scatter, Gate, Pull and Blend controls](docs/screenshot.png)
+
+[More in Spectrum and repair](https://github.com/offlineartisan/gedk-atlas#spectrum-and-repair) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [andrewreeman/SpectralSuite](https://github.com/andrewreeman/SpectralSuite) (Unlicense) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — FFT spectral manglers: Bin Scrambler, Gate, Freq Shifter, Freq Magnet
 
 ## Download (Linux & macOS CLAP)
 
