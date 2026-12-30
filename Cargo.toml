@@ -1,6 +1,6 @@
 [package]
 name = "atlas-017-spectralsuite"
-version = "0.5.0"
+version = "0.5.1"
 edition = "2024"
 license = "MIT"
 description = "FFT spectral manglers: Bin Scrambler, Gate, Freq Shifter, Freq Magnet"
